@@ -1,0 +1,11 @@
+export interface Service {
+  id: number;
+  name: string;
+  description: string;
+  price: number;
+  category: string;
+}
+
+export interface SelectedService extends Service {
+  quantity: number;
+}
